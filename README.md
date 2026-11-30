@@ -1,6 +1,6 @@
 # [Variable Name Converter API](https://apiverve.com/marketplace/variablenameconverter?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Variable Name Converter transforms variable names between different naming conventions including camelCase, snake_case, PascalCase, and kebab-case.
+Variable Name Converter transforms variable names between different naming conventions including camelCase, snake_case, PascalCase, and kebab-case. Punctuation that cannot appear in an identifier, such as the parentheses in Order Total ($), separates words and is dropped, so spreadsheet headers convert cleanly.
 
 The Variable Name Converter API provides a simple, reliable way to integrate variable name converter functionality into your applications. Built for developers who need production-ready variable name converter capabilities without the complexity of building from scratch.
 
