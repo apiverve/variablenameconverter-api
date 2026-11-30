@@ -1,7 +1,7 @@
 Variable Name Converter API
 ============
 
-Variable Name Converter transforms variable names between different naming conventions including camelCase, snake_case, PascalCase, and kebab-case.
+Variable Name Converter transforms variable names between different naming conventions including camelCase, snake_case, PascalCase, and kebab-case. Punctuation that cannot appear in an identifier, such as the parentheses in Order Total ($), separates words and is dropped, so spreadsheet headers convert cleanly.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.VariableNameConverter.svg)](https://www.nuget.org/packages/APIVerve.API.VariableNameConverter)
