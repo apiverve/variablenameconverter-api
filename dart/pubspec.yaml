@@ -1,6 +1,6 @@
 name: apiverve_variablenameconverter
 description: "Variable Name Converter transforms variable names between different naming conventions including camelCase, snake_case, PascalCase, and kebab-case. Punctuation that cannot appear in an identifier, such as the parentheses in Order Total ($), separates words and is dropped, so spreadsheet headers convert cleanly."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/variablenameconverter?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/variablenameconverter-api/tree/main/dart
 
